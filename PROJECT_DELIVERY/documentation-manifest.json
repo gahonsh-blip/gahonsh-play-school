@@ -1,0 +1,959 @@
+[
+  {
+    "folder": "PROJECT_DELIVERY/01_PROJECT_SUMMARY",
+    "file": "PROJECT_SCOPE_AND_REQUIREMENTS",
+    "title": "Project Scope and Deliverables",
+    "subtitle": "GAHONSH COACHING CENTER – Child Play School · Handover summary",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "paragraphs": [
+          "This project provides a bilingual, mobile-first WordPress theme and parent-information website for GAHONSH COACHING CENTER – Upar Wala Alam Child Play School. School identity and contact details were supplied for the project and still require owner confirmation before public launch."
+        ]
+      },
+      {
+        "heading": "Website scope",
+        "bullets": [
+          "Twelve pages: Home, About, Programs, Daily Routine, Child Safety, Admissions, Fees and Facilities, Parents, Government Rules and Guidelines, Teachers, Learning Gallery, and Contact.",
+          "Hindi and English navigation and copy; mobile menu; responsive layout; photo carousel with pause and reduced-motion behavior.",
+          "A proposed 180-minute timetable, printable admission form, parent resources and a protected parent-enquiry form. A separate online admission workflow is optional and disabled by default.",
+          "A dedicated teacher page that does not invent staff names or credentials, and a gallery whose client-supplied photographs are labelled illustrative."
+        ]
+      },
+      {
+        "heading": "Privacy, claims and technology",
+        "bullets": [
+          "The printable admission form is an offline option. The separate online admission form remains disabled until owner approval, an approved retention/deletion statement, HTTPS, encrypted mail and a school-controlled inbox are verified. If enabled, it emails child/guardian data without storing the submission in the site database; email/hosting providers may retain copies.",
+          "No fee amount, school recognition, registration, staff qualification, facility adequacy or current operating schedule is asserted without owner or authority evidence.",
+          "The source is a custom WordPress PHP theme using local CSS and JavaScript. No paid plugin, API, subscription, analytics or external font service is included.",
+          "The client confirmed rights and written guardian consent for the 12 supplied activity photographs; supporting records were not independently inspected and must be retained."
+        ]
+      },
+      {
+        "heading": "Delivery boundary",
+        "paragraphs": [
+          "The handover contains source, reports and supporting files. A production domain, host, GitHub remote, credentials and a production deployment were not supplied. LocalWP is a development environment, not a public launch."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/01_PROJECT_SUMMARY",
+    "file": "REQUIREMENT_TRACEABILITY_MATRIX",
+    "title": "Requirement Traceability Matrix",
+    "subtitle": "Requested outcomes mapped to implementation and remaining validation",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Feature and evidence map",
+        "table": {
+          "headers": [
+            "Requirement",
+            "Implementation / evidence",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Bilingual, mobile-first site",
+              "WordPress theme; Hindi/English content and language switch; responsive CSS and menu.",
+              "Source complete; browser QA recorded separately."
+            ],
+            [
+              "Ten requested pages",
+              "Original ten pages remain; Teachers and Learning Gallery add two supporting pages.",
+              "12 page templates/content entries."
+            ],
+            [
+              "Photo slideshow",
+              "12 responsive WebP photos; carousel controls, pause and reduced-motion support.",
+              "Client attested rights/consent; keep records."
+            ],
+            [
+              "Admission form",
+              "Printable paper form plus a separate online form that is disabled by default.",
+              "Online intake requires written owner/privacy approval, a retention notice, explicit enablement and secure mail tests."
+            ],
+            [
+              "Three-hour timetable",
+              "Proposed nine-part sample sums to 180 minutes.",
+              "Actual school hours need owner confirmation."
+            ],
+            [
+              "Safety and parent guidance",
+              "Dedicated safety page, handouts, and emergency/facility checklists.",
+              "Operational procedures need school verification."
+            ],
+            [
+              "Government guidance",
+              "Jharkhand Rules, NCPCR play-school guidance and NCERT NCF-FS linked with caveats.",
+              "Current applicability requires district confirmation."
+            ],
+            [
+              "Fees and facilities",
+              "No unverified fee amount or facility-compliance claim is published.",
+              "Owner must confirm any future public figures."
+            ],
+            [
+              "Secure enquiry",
+              "Nonce, validation, honeypot and rate limit; parent contact email only.",
+              "Real mail delivery needs host/admin testing."
+            ],
+            [
+              "GitHub / live deployment",
+              "Source repository prepared locally; no remote/host/domain was supplied.",
+              "Not pushed or deployed."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/02_RESEARCH_AND_GOVERNMENT_GUIDELINES",
+    "file": "OFFICIAL_SOURCE_VERIFICATION_LOG",
+    "title": "Official Source Verification Log",
+    "subtitle": "Source identity, review boundary and legal-status caveats",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Official sources",
+        "table": {
+          "headers": [
+            "Source",
+            "Official reference",
+            "What was checked"
+          ],
+          "rows": [
+            [
+              "Government of Jharkhand",
+              "Jharkhand State Play Schools (Recognition and Control) Rules, 2017; official state PDF.",
+              "The official notification text and cited rule/page references were reviewed in the earlier research pass. Current amendments, classification and enforcement were not independently confirmed."
+            ],
+            [
+              "NCPCR",
+              "Regulatory Guidelines for Private Play Schools; official NCPCR PDF.",
+              "The current official PDF viewer displayed the document title and 29-page count. The first page was visible; current legal force and full text were not re-established in this pass."
+            ],
+            [
+              "NCERT",
+              "National Curriculum Framework for the Foundational Stage, 2022; official NCERT PDF.",
+              "The official PDF cover identifies NCF-FS 2022 and the viewer showed 360 pages. It is curriculum guidance, not a school licence."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Official links",
+        "links": [
+          [
+            "Jharkhand Rules (official state PDF)",
+            "https://jharkhand.jharkhand.gov.in/Home/ViewDoc?id=D025DO003SD00629072019015406590"
+          ],
+          [
+            "NCPCR Regulatory Guidelines for Private Play Schools (official PDF)",
+            "https://www.ncpcr.gov.in/public/index.php/viewPdf/17835062196a4e252b6e7ad_c.pdf"
+          ],
+          [
+            "NCERT NCF for Foundational Stage 2022 (official PDF)",
+            "https://ncert.nic.in/pdf/NCF_for_Foundational_Stage_20_October_2022.pdf"
+          ],
+          [
+            "India Code — central legislation portal",
+            "https://www.indiacode.nic.in/"
+          ]
+        ]
+      },
+      {
+        "heading": "How to use this research",
+        "bullets": [
+          "A government document does not establish that it currently applies to this school or that the school has complied with it.",
+          "Ask the competent Khunti district authority for current written requirements, the school's classification, recognition process, fee controls and premises/staff standards.",
+          "Do not publish recognition, registration, licence, approved-fee or compliance claims based only on this report.",
+          "The long NCERT framework is linked but not bundled; no third-party or unrelated child photographs are included."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/03_WEBSITE_DESIGN_AND_STRUCTURE",
+    "file": "PAGE_MAP_AND_CONTENT_INVENTORY",
+    "title": "Website Page Map and Content Inventory",
+    "subtitle": "Twelve bilingual routes and the parent task each supports",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Pages",
+        "table": {
+          "headers": [
+            "Page",
+            "Parent information",
+            "Primary action / content"
+          ],
+          "rows": [
+            [
+              "Home",
+              "School introduction and learning approach.",
+              "Admission enquiry, call, activity highlights and slideshow."
+            ],
+            [
+              "About",
+              "School purpose and family partnership.",
+              "Confirm school details directly."
+            ],
+            [
+              "Programs",
+              "Play, language, stories, numeracy, art and movement.",
+              "Review proposed activities."
+            ],
+            [
+              "Daily Routine",
+              "Example 180-minute day.",
+              "View/print timetable; confirm actual hours."
+            ],
+            [
+              "Child Safety",
+              "Supervision, hygiene, safe activity and communication prompts.",
+              "Ask the school about its procedures."
+            ],
+            [
+              "Admissions",
+              "Admission steps, printable paper form and owner-gated online email form.",
+              "Online form remains hidden until explicitly enabled with a school-approved retention notice."
+            ],
+            [
+              "Fees and Facilities",
+              "No verified fee schedule; facility questions.",
+              "Confirm any amount and facilities directly."
+            ],
+            [
+              "Parents",
+              "Preparation, communication and parent resources.",
+              "Read or download guidance."
+            ],
+            [
+              "Rules and Guidelines",
+              "Official sources and compliance caveats.",
+              "Open official government references."
+            ],
+            [
+              "Teachers",
+              "Staff information without invented profiles.",
+              "Ask the school for verified names and credentials."
+            ],
+            [
+              "Learning Gallery",
+              "Illustrative client-supplied activity photographs.",
+              "View responsive images and captions."
+            ],
+            [
+              "Contact",
+              "School contact details supplied for the project.",
+              "Call, email or send a parent enquiry."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Navigation and content rules",
+        "bullets": [
+          "The language switch uses the site’s English/Hindi copy and a first-party preference; no machine-translation service is used.",
+          "Navigation links resolve from the WordPress page slugs. Theme 1.3.2 creates missing pages idempotently; Teachers and Gallery also have a public fallback to prevent 404s.",
+          "The supplied GAHONSH play-school logo is bundled in theme header/footer, favicon, PNG exports, editable HTML reports, PDFs and the admission DOCX.",
+          "Fees, actual opening hours, staff credentials, facilities and legal status remain owner/district-confirmation items."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/05_ADMISSION_FORMS",
+    "file": "ADMISSION_FORM_ENGLISH",
+    "title": "Parent / Guardian Admission Form",
+    "subtitle": "Blank paper form · Complete and return directly to the school",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Child information",
+        "table": {
+          "headers": [
+            "Field",
+            "Write here"
+          ],
+          "rows": [
+            [
+              "Child's full name",
+              "________________________________________________"
+            ],
+            [
+              "Date of birth",
+              "________________________"
+            ],
+            [
+              "Gender (optional)",
+              "________________________"
+            ],
+            [
+              "Preferred program",
+              "________________________________________________"
+            ],
+            [
+              "Previous school (optional)",
+              "________________________________________________"
+            ],
+            [
+              "Preferred admission date (optional)",
+              "________________________"
+            ],
+            [
+              "Additional information (optional)",
+              "________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Parent / guardian and contact",
+        "table": {
+          "headers": [
+            "Field",
+            "Write here"
+          ],
+          "rows": [
+            [
+              "Father's name (optional)",
+              "________________________________________________"
+            ],
+            [
+              "Mother's name (optional)",
+              "________________________________________________"
+            ],
+            [
+              "Primary guardian name and relationship",
+              "________________________________________________"
+            ],
+            [
+              "Primary phone",
+              "________________________"
+            ],
+            [
+              "Alternate contact (optional)",
+              "________________________"
+            ],
+            [
+              "Email (optional)",
+              "________________________________________________"
+            ],
+            [
+              "Home address",
+              "________________________________________________\n________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Care and emergency details",
+        "table": {
+          "headers": [
+            "Field",
+            "Write here"
+          ],
+          "rows": [
+            [
+              "Emergency contact name and phone",
+              "________________________________________________"
+            ],
+            [
+              "Allergy / care information (optional; share only what is needed)",
+              "________________________________________________\n________________________________________________"
+            ],
+            [
+              "Authorized collection person(s), if requested by the school",
+              "________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Declaration and privacy",
+        "paragraphs": [
+          "I confirm that the information I choose to provide is accurate to the best of my knowledge. I will tell the school if relevant contact or care information changes.",
+          "This blank paper form is not submitted to the website. A separate online form exists but is disabled by default; if enabled, it emails information to the WordPress administrator and the email/hosting providers may retain copies. Ask the school how records are stored, who can access them and how long they are kept. Do not attach identity documents unless the school explains a lawful need and secure process. Photograph consent is separate and is not granted by signing this form."
+        ],
+        "bullets": [
+          "Parent / guardian signature: __________________________________   Date: __________________",
+          "School should explain the applicable admission age and current requirements before accepting the form."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/05_ADMISSION_FORMS",
+    "file": "ADMISSION_FORM_HINDI",
+    "title": "अभिभावक / संरक्षक प्रवेश फॉर्म",
+    "subtitle": "खाली कागज़ी फॉर्म · भरकर सीधे स्कूल को दें",
+    "language": "hi",
+    "sections": [
+      {
+        "heading": "बच्चे की जानकारी",
+        "table": {
+          "headers": [
+            "जानकारी",
+            "यहाँ लिखें"
+          ],
+          "rows": [
+            [
+              "बच्चे का पूरा नाम",
+              "________________________________________________"
+            ],
+            [
+              "जन्म तिथि",
+              "________________________"
+            ],
+            [
+              "लिंग (वैकल्पिक)",
+              "________________________"
+            ],
+            [
+              "पसंदीदा कार्यक्रम",
+              "________________________________________________"
+            ],
+            [
+              "पिछला स्कूल (वैकल्पिक)",
+              "________________________________________________"
+            ],
+            [
+              "पसंदीदा प्रवेश तिथि (वैकल्पिक)",
+              "________________________"
+            ],
+            [
+              "अतिरिक्त जानकारी (वैकल्पिक)",
+              "________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "माता-पिता / अभिभावक और संपर्क",
+        "table": {
+          "headers": [
+            "जानकारी",
+            "यहाँ लिखें"
+          ],
+          "rows": [
+            [
+              "पिता का नाम (वैकल्पिक)",
+              "________________________________________________"
+            ],
+            [
+              "माता का नाम (वैकल्पिक)",
+              "________________________________________________"
+            ],
+            [
+              "मुख्य अभिभावक का नाम और संबंध",
+              "________________________________________________"
+            ],
+            [
+              "मुख्य फोन",
+              "________________________"
+            ],
+            [
+              "वैकल्पिक संपर्क (वैकल्पिक)",
+              "________________________"
+            ],
+            [
+              "ईमेल (वैकल्पिक)",
+              "________________________________________________"
+            ],
+            [
+              "घर का पता",
+              "________________________________________________\n________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "देखभाल और आपातकालीन जानकारी",
+        "table": {
+          "headers": [
+            "जानकारी",
+            "यहाँ लिखें"
+          ],
+          "rows": [
+            [
+              "आपातकालीन संपर्क का नाम और फोन",
+              "________________________________________________"
+            ],
+            [
+              "एलर्जी / देखभाल जानकारी (वैकल्पिक; केवल आवश्यक जानकारी दें)",
+              "________________________________________________\n________________________________________________"
+            ],
+            [
+              "बच्चे को लेने के अधिकृत व्यक्ति (यदि स्कूल पूछे)",
+              "________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "घोषणा और निजता",
+        "paragraphs": [
+          "मेरी जानकारी के अनुसार मेरे द्वारा दी गई जानकारी सही है। संपर्क या देखभाल की जरूरी जानकारी बदलने पर मैं स्कूल को बताऊँगा/बताऊँगी।",
+          "यह खाली कागज़ी फॉर्म वेबसाइट पर जमा नहीं होता। अलग ऑनलाइन फॉर्म मौजूद है पर वह default से बंद है; चालू होने पर जानकारी WordPress प्रशासक को ईमेल होती है और ईमेल/होस्टिंग प्रदाता प्रति रख सकते हैं। स्कूल से पूछें कि रिकॉर्ड कहाँ रखे जाते हैं, किसे पहुँच है और कितने समय तक रखे जाते हैं। वैध जरूरत और सुरक्षित प्रक्रिया समझे बिना पहचान दस्तावेज़ न जोड़ें। इस फॉर्म पर हस्ताक्षर से फोटो की अनुमति नहीं मिलती।"
+        ],
+        "bullets": [
+          "माता-पिता / अभिभावक के हस्ताक्षर: ______________________________   तारीख: ______________",
+          "फॉर्म स्वीकार करने से पहले स्कूल से लागू प्रवेश आयु और वर्तमान आवश्यकताओं की पुष्टि करें।"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/06_FEES_AND_FACILITIES",
+    "file": "FEE_SCHEDULE_VERIFICATION_TEMPLATE",
+    "title": "Fee Schedule Verification Template",
+    "subtitle": "No fee amount supplied or approved for publication",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Important: complete only after verification",
+        "paragraphs": [
+          "No verified fee schedule was supplied for this project. The blank rows below are an owner-use worksheet, not a published offer, government-approved amount or proof of applicable fee controls. Obtain written confirmation from the school and competent district authority before publishing or collecting fees."
+        ]
+      },
+      {
+        "heading": "Owner worksheet",
+        "table": {
+          "headers": [
+            "Item to verify",
+            "Confirmed details / amount",
+            "Source and date"
+          ],
+          "rows": [
+            [
+              "Admission / one-time charge",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Tuition and billing period",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Materials / optional items",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Refund / withdrawal policy",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Payment methods and receipt process",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Authority confirmation reference",
+              "________________________",
+              "________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Publication control",
+        "bullets": [
+          "Do not fill an amount from memory, a draft offer, another school, or a family message.",
+          "Record who confirmed each amount, the effective date, billing frequency and any written authority direction.",
+          "Translate the verified schedule accurately into Hindi and English and give the owner a final review before publishing."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/06_FEES_AND_FACILITIES",
+    "file": "FACILITIES_AND_SAFETY_CHECKLIST",
+    "title": "Facilities and Child-Safety Verification Checklist",
+    "subtitle": "Owner / competent-authority inspection worksheet · not a compliance certificate",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Premises and access",
+        "table": {
+          "headers": [
+            "Check item",
+            "Observed / evidence",
+            "Follow-up owner"
+          ],
+          "rows": [
+            [
+              "Secure boundary and child-safe entry/exit",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Ventilation, circulation and usable room capacity",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Accessible route and child-friendly toilet",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Handwashing point and safe drinking water",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Indoor and outdoor play area hazards",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Fire-safety equipment and emergency exit",
+              "________________________",
+              "________________________"
+            ],
+            [
+              "Cleaning, sanitation and pest-control records",
+              "________________________",
+              "________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Care and safeguarding",
+        "bullets": [
+          "Confirm adult supervision, attendance and child handover/authorized pickup procedures.",
+          "Ask about first aid, illness response, emergency contacts and incident recording.",
+          "Check staff training, child-protection practice, parent communication and secure handling of records.",
+          "State Rules and national guidance may contain different requirements; have the competent district authority assess the actual premises and current rules."
+        ]
+      },
+      {
+        "heading": "Evidence record",
+        "bullets": [
+          "Inspection date: __________________   Inspector / authority: __________________",
+          "Evidence reference: __________________   Corrective actions and due date: __________________",
+          "Do not describe the site as safe, compliant, recognized or inspected unless the responsible authority and school verify the exact claim."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/08_STAFF_AND_SAFETY",
+    "file": "STAFF_SUPERVISION_CHECKLIST",
+    "title": "Staff and Supervision Verification Checklist",
+    "subtitle": "Blank management worksheet · do not invent staff details",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Staff records",
+        "table": {
+          "headers": [
+            "Record / practice",
+            "Verified evidence",
+            "Review date"
+          ],
+          "rows": [
+            [
+              "Staff name and role",
+              "________________________",
+              "________________"
+            ],
+            [
+              "Qualification / training evidence",
+              "________________________",
+              "________________"
+            ],
+            [
+              "Identity and reference checks, as applicable",
+              "________________________",
+              "________________"
+            ],
+            [
+              "First-aid and emergency-response preparation",
+              "________________________",
+              "________________"
+            ],
+            [
+              "Child-protection code and reporting route",
+              "________________________",
+              "________________"
+            ],
+            [
+              "Attendance and substitute-cover process",
+              "________________________",
+              "________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Supervision planning",
+        "bullets": [
+          "Record the actual number of children and responsible adults for each activity and time period.",
+          "Check the applicable staff and caregiver ratios with the competent authority; do not infer them from this worksheet.",
+          "Keep a handover list for arrival and collection and ensure children are released only through the school's verified process.",
+          "Store staff records and child-related information securely with access limited to responsible personnel."
+        ]
+      },
+      {
+        "heading": "Owner sign-off",
+        "bullets": [
+          "Reviewed by: __________________   Date: __________________",
+          "Open actions: ________________________________________________________________",
+          "This blank checklist is not proof of qualifications, staffing adequacy, safeguarding or legal compliance."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/08_STAFF_AND_SAFETY",
+    "file": "EMERGENCY_INCIDENT_RECORD_TEMPLATE",
+    "title": "Emergency and Incident Record Template",
+    "subtitle": "Blank internal form · store securely and restrict access",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Event details",
+        "table": {
+          "headers": [
+            "Field",
+            "Record"
+          ],
+          "rows": [
+            [
+              "Date and time",
+              "________________________________________________"
+            ],
+            [
+              "Location / activity",
+              "________________________________________________"
+            ],
+            [
+              "People present (use minimum necessary detail)",
+              "________________________________________________"
+            ],
+            [
+              "What was directly observed (facts only)",
+              "________________________________________________\n________________________________________________"
+            ],
+            [
+              "Immediate action and first aid",
+              "________________________________________________\n________________________________________________"
+            ],
+            [
+              "Emergency service contacted and time, if applicable",
+              "________________________________________________"
+            ],
+            [
+              "Parent / guardian contacted by whom and when",
+              "________________________________________________"
+            ],
+            [
+              "Follow-up, responsible person and due date",
+              "________________________________________________"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Record handling",
+        "bullets": [
+          "Record factual observations promptly; do not speculate, blame or include irrelevant personal details.",
+          "Follow the school's safeguarding and emergency procedures and applicable reporting duties.",
+          "Store this record securely, share only with authorized people, and follow the school's approved retention process."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/10_FINAL_DELIVERY",
+    "file": "FINAL_DELIVERY_REPORT",
+    "title": "Final Delivery and Verification Report",
+    "subtitle": "Project source, tests, environment checks and launch boundaries",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Delivered locally",
+        "bullets": [
+          "Bilingual custom WordPress theme with twelve page definitions, responsive navigation and local CSS/JavaScript.",
+          "Twelve client-supplied illustrative photos converted into 30 responsive WebP variants; the client attested rights and guardian consent, and the records must be retained.",
+          "Parent resources, source research, QA reports, printable admission forms and structured handover materials."
+        ]
+      },
+      {
+        "heading": "Verification performed",
+        "bullets": [
+          "Node automated tests and PHP syntax lint were run; the project README and QA report record the final exact results.",
+          "The active LocalWP theme was backed up, overlaid with the project theme, and all 48 source files passed SHA-256 comparison. Existing Home and Daily Routine routes rendered the updated site in the browser.",
+          "Theme 1.3.2 fixed the Teachers/Gallery 404 and nested-content bug. Both pages were created and verified as published WordPress pages through the LocalWP REST API.",
+          "The supplied logo was added to header/footer, favicon, touch icon, 37 generated PDFs and the editable admission DOCX.",
+          "Do not interpret the LocalWP development host as a public deployment. WordPress admin page creation, real email and production hosting require separate checks."
+        ]
+      },
+      {
+        "heading": "Not delivered / owner action",
+        "bullets": [
+          "No production domain, host, credentials or GitHub remote was supplied; no production deployment or remote push is claimed.",
+          "Owner must verify name, Hindi spelling, contact information, fees, hours, admissions, staff, facilities and emergency process.",
+          "District authority must confirm the currently applicable recognition, premises, staffing and fee requirements in writing.",
+          "Keep the written rights and guardian-consent records for the supplied child photographs and confirm permission scope before public launch."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/10_FINAL_DELIVERY",
+    "file": "PENDING_ITEMS_AND_KNOWN_LIMITATIONS",
+    "title": "Pending Items and Known Limitations",
+    "subtitle": "Clear handoff of items that require owner, administrator or authority action",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "School-owner confirmation",
+        "bullets": [
+          "Confirm legal school name, Hindi spelling/transliteration, postal address, phone, email and whether each contact route is active.",
+          "Provide the current approved fee schedule, actual school hours, admission process, required documents, facilities and emergency contacts.",
+          "Verify the client-attested photo permissions and keep written guardian-consent evidence before publishing identifiable children."
+        ]
+      },
+      {
+        "heading": "District and legal verification",
+        "bullets": [
+          "Ask the competent Khunti district authority whether and how the Jharkhand 2017 Rules apply, whether they have been amended, and what recognition process is currently in force.",
+          "Obtain an assessment of the actual premises, occupancy, staff, toilets, drinking water, fire arrangements and safeguarding practices.",
+          "Treat NCPCR guidance and NCERT curriculum recommendations as references, not proof of school recognition or compliance."
+        ]
+      },
+      {
+        "heading": "Technical / production",
+        "bullets": [
+          "Authenticate to LocalWP WordPress admin and verify the updated theme, newly created pages, site language, permalink routes and PDFs.",
+          "Test contact email delivery on staging with synthetic data; do not submit real child information during tests.",
+          "Choose an approved private GitHub destination before pushing photo assets. Provide production host/domain and written deployment approval.",
+          "Set HTTPS, backups, administrator MFA, mail delivery, privacy/retention practices, sitemap and final accessibility review."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/02_RESEARCH_AND_GOVERNMENT_GUIDELINES",
+    "file": "JHARKHAND_PRESCHOOL_GUIDELINES",
+    "title": "Jharkhand Preschool Government Guidelines",
+    "subtitle": "Official 2017 Rules and current-verification boundary",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Official source",
+        "links": [
+          [
+            "Jharkhand State Play Schools (Recognition and Control) Rules, 2017",
+            "https://jharkhand.jharkhand.gov.in/Home/ViewDoc?id=D025DO003SD00629072019015406590"
+          ]
+        ]
+      },
+      {
+        "heading": "Legal vs recommended",
+        "paragraphs": [
+          "The official text is a source for possible recognition, age, fee, instructional-hour and staffing provisions. It is not, by itself, proof that GAHONSH is registered or compliant."
+        ],
+        "bullets": [
+          "Legal applicability and amendments must be confirmed by the competent Khunti district authority.",
+          "Premises, water, toilets, supervision, first aid and pickup practices should be checked as applicable requirements or recommended practical controls, not assumed.",
+          "Do not publish a licence, registration or approved-fee claim without written evidence."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/02_RESEARCH_AND_GOVERNMENT_GUIDELINES",
+    "file": "NATIONAL_ECCE_GUIDELINES",
+    "title": "National ECCE Guidelines",
+    "subtitle": "NCPCR guidance and NCERT Foundational Stage curriculum",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Official references",
+        "links": [
+          [
+            "NCPCR Regulatory Guidelines for Private Play Schools",
+            "https://www.ncpcr.gov.in/public/index.php/viewPdf/17835062196a4e252b6e7ad_c.pdf"
+          ],
+          [
+            "NCERT National Curriculum Framework for the Foundational Stage 2022",
+            "https://ncert.nic.in/pdf/NCF_for_Foundational_Stage_20_October_2022.pdf"
+          ]
+        ]
+      },
+      {
+        "heading": "Correct interpretation",
+        "bullets": [
+          "NCPCR guidance is child-rights and private play-school guidance; it is not itself proof of GAHONSH registration.",
+          "NCERT NCF-FS 2022 is curriculum guidance, not a school licence or recognition certificate.",
+          "Jharkhand's State Rules are the primary local legal reference; current applicability must be checked in writing.",
+          "No national guidance should be described as a personal, district or school approval."
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "PROJECT_DELIVERY/01_PROJECT_SUMMARY",
+    "file": "SCHOOL_INFORMATION_SHEET",
+    "title": "GAHONSH School Information Sheet",
+    "subtitle": "Owner-completion template — no unverified claims",
+    "language": "en",
+    "sections": [
+      {
+        "heading": "Identity",
+        "table": {
+          "headers": [
+            "Field",
+            "Current / confirm here"
+          ],
+          "rows": [
+            [
+              "Legal school name",
+              "GAHONSH COACHING CENTER – ऊपर वाला आलम चाइल्ड प्ले स्कूल"
+            ],
+            [
+              "Postal address",
+              "Upar Balalong, Arki, Khunti, Jharkhand 835225"
+            ],
+            [
+              "Phone",
+              "8825183628"
+            ],
+            [
+              "Email",
+              "gahonsh@gmail.com"
+            ],
+            [
+              "Operating hours",
+              "Owner confirmation pending"
+            ],
+            [
+              "Fee schedule",
+              "Owner/district confirmation pending"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Facilities and staff",
+        "bullets": [
+          "Staff names and qualifications: owner confirmation pending.",
+          "Classroom, play area, toilets, drinking water, first aid and emergency arrangements: physically inspect and record.",
+          "Admission age, required documents and fee policy: confirm in writing.",
+          "Recognition/registration status: district/competent-authority confirmation pending."
+        ]
+      }
+    ]
+  }
+]
